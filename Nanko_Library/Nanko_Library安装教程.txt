@@ -1,0 +1,2 @@
+安装教程
+把Nanko_Library图库复制到D:\ComfyUI-TY-v1.7\ComfyUI\models就可以使用子节点.
